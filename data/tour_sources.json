@@ -1,0 +1,8 @@
+{
+  "per_source": 3,
+  "sources": [
+    {"url": "https://sletat.ru/hot-tour/saint_petersburg/turkey/istanbul/", "country": "Турция", "img": "istanbul.jpg", "mode": ""},
+    {"url": "https://sletat.ru/hot-tour/saint_petersburg/uae/", "country": "ОАЭ", "img": "dubai.jpg", "mode": "country"},
+    {"url": "https://sletat.ru/hot-tour/saint_petersburg/egypt/hotel_4/", "country": "Египет", "img": "egypt.jpg", "mode": ""}
+  ]
+}

@@ -1,0 +1,193 @@
+{
+ "checked": "28 ноября 2026",
+ "source_label": "Sletat.ru",
+ "source_url": "https://sletat.ru/hot-tour/saint_petersburg/",
+ "pax_note": "за 2 взрослых",
+ "tours": [
+  {
+   "id": "ada-antik",
+   "n": "Ada Antik Otel",
+   "t": "abroad",
+   "c": "Турция",
+   "dt": "7–10 декабря 2026 · 3 ночи",
+   "k": "2026-12-07",
+   "m": [
+    12
+   ],
+   "img": "istanbul.jpg",
+   "b": "Без питания",
+   "p": 54211,
+   "u": "за 2 взрослых",
+   "d": "Стамбул · номер Economy Double Room.",
+   "src": "https://sletat.ru/hot-tour/saint_petersburg/turkey/istanbul/"
+  },
+  {
+   "id": "lola-hotel",
+   "n": "The Lola Hotel",
+   "t": "abroad",
+   "c": "Турция",
+   "dt": "5–8 декабря 2026 · 3 ночи",
+   "k": "2026-12-05",
+   "m": [
+    12
+   ],
+   "img": "istanbul.jpg",
+   "b": "2★ · без питания",
+   "p": 55501,
+   "u": "за 2 взрослых",
+   "d": "Стамбул · номер Economy Double.",
+   "src": "https://sletat.ru/hot-tour/saint_petersburg/turkey/istanbul/"
+  },
+  {
+   "id": "istanbul-dedem",
+   "n": "Istanbul Dedem Hotel",
+   "t": "abroad",
+   "c": "Турция",
+   "dt": "7–10 декабря 2026 · 3 ночи",
+   "k": "2026-12-07",
+   "m": [
+    12
+   ],
+   "img": "istanbul.jpg",
+   "b": "3★ · только завтрак",
+   "p": 56253,
+   "u": "за 2 взрослых",
+   "d": "Стамбул · номер Deluxe Room.",
+   "src": "https://sletat.ru/hot-tour/saint_petersburg/turkey/istanbul/"
+  },
+  {
+   "id": "crystal-plaza",
+   "n": "Crystal Plaza Hotel",
+   "t": "abroad",
+   "c": "ОАЭ",
+   "dt": "3–8 декабря 2026 · 5 ночей",
+   "k": "2026-12-03",
+   "m": [
+    12
+   ],
+   "img": "dubai.jpg",
+   "imgMode": "country",
+   "b": "2★ · только завтрак",
+   "p": 79742,
+   "u": "за 2 взрослых",
+   "d": "Шарджа · номер Standard.",
+   "src": "https://sletat.ru/hot-tour/saint_petersburg/uae/"
+  },
+  {
+   "id": "citymax-sharjah",
+   "n": "Citymax Sharjah",
+   "t": "abroad",
+   "c": "ОАЭ",
+   "dt": "3–8 декабря 2026 · 5 ночей",
+   "k": "2026-12-03",
+   "m": [
+    12
+   ],
+   "img": "dubai.jpg",
+   "imgMode": "country",
+   "b": "3★ · только завтрак",
+   "p": 80683,
+   "u": "за 2 взрослых",
+   "d": "Шарджа · номер Standard.",
+   "src": "https://sletat.ru/hot-tour/saint_petersburg/uae/"
+  },
+  {
+   "id": "royal-hotel-sharjah",
+   "n": "Royal Hotel",
+   "t": "abroad",
+   "c": "ОАЭ",
+   "dt": "3–8 декабря 2026 · 5 ночей",
+   "k": "2026-12-03",
+   "m": [
+    12
+   ],
+   "img": "dubai.jpg",
+   "imgMode": "country",
+   "b": "3★ · без питания",
+   "p": 82052,
+   "u": "за 2 взрослых",
+   "d": "Шарджа · номер Standard · 3-я линия, песок.",
+   "src": "https://sletat.ru/hot-tour/saint_petersburg/uae/"
+  },
+  {
+   "id": "ecotel-dahab",
+   "n": "Ecotel Dahab Bay View Resort",
+   "t": "abroad",
+   "c": "Египет",
+   "dt": "5–10 декабря 2026 · 5 ночей",
+   "k": "2026-12-05",
+   "m": [
+    12
+   ],
+   "img": "egypt.jpg",
+   "b": "4★ · завтрак и ужин",
+   "p": 81594,
+   "u": "за 2 взрослых",
+   "d": "Дахаб · номер Standard Sea View · 1-я линия, песок.",
+   "src": "https://sletat.ru/hot-tour/saint_petersburg/egypt/hotel_4/"
+  },
+  {
+   "id": "viking-club",
+   "n": "Viking Club",
+   "t": "abroad",
+   "c": "Египет",
+   "dt": "5–14 декабря 2026 · 9 ночей",
+   "k": "2026-12-05",
+   "m": [
+    12
+   ],
+   "img": "egypt.jpg",
+   "b": "4★ · всё включено",
+   "p": 85744,
+   "u": "за 2 взрослых",
+   "d": "Наама Бей · номер Standard · 3-я линия, песок.",
+   "src": "https://sletat.ru/hot-tour/saint_petersburg/egypt/hotel_4/"
+  },
+  {
+   "id": "dahab-bay-hotel",
+   "n": "Dahab Bay Hotel",
+   "t": "abroad",
+   "c": "Египет",
+   "dt": "5–10 декабря 2026 · 5 ночей",
+   "k": "2026-12-05",
+   "m": [
+    12
+   ],
+   "img": "egypt.jpg",
+   "b": "4★ · только завтрак",
+   "p": 86022,
+   "u": "за 2 взрослых",
+   "d": "Дахаб · номер Economy Double · 1-я линия.",
+   "src": "https://sletat.ru/hot-tour/saint_petersburg/egypt/hotel_4/"
+  },
+  {
+   "id": "custom",
+   "n": "Индивидуальный подбор",
+   "t": "custom",
+   "c": "Свой маршрут",
+   "dt": "Ваш маршрут · ваши даты",
+   "k": "2099-12-31",
+   "m": [],
+   "img": "custom.jpg",
+   "b": "Эксклюзив",
+   "p": 0,
+   "u": "по запросу",
+   "d": "Подберём маршрут под ваши даты, бюджет и состав группы: от выходных в области до дальних стран."
+  },
+  {
+   "id": "excursions",
+   "n": "Индивидуальные экскурсии с гидом",
+   "t": "russia",
+   "c": "Россия",
+   "dt": "Даты — по вашему выбору",
+   "k": "2099-12-31",
+   "m": [],
+   "img": "karelia.jpg",
+   "b": "С гидом",
+   "p": 0,
+   "u": "",
+   "d": "Санкт-Петербург и Ленобласть: музеи, дворцы, Выборг, Карелия.",
+   "page": "/excursions/"
+  }
+ ]
+}
