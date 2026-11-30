@@ -2,4 +2,7 @@ User-agent: *
 Allow: /
 Disallow: /favorites/
 
+# Яндекс: не считать страницы с метками и служебными параметрами разными
+Clean-param: utm_source&utm_medium&utm_campaign&utm_content&utm_term&yclid&ysclid&gclid&fbclid&openstat&country /
+
 Sitemap: https://novotours.ru/sitemap.xml
