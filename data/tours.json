@@ -1,165 +1,9 @@
 {
- "checked": "28 ноября 2026",
+ "checked": "1 декабря 2026",
  "source_label": "Sletat.ru",
  "source_url": "https://sletat.ru/hot-tour/saint_petersburg/",
  "pax_note": "за 2 взрослых",
  "tours": [
-  {
-   "id": "ada-antik",
-   "n": "Ada Antik Otel",
-   "t": "abroad",
-   "c": "Турция",
-   "dt": "7–10 декабря 2026 · 3 ночи",
-   "k": "2026-12-07",
-   "m": [
-    12
-   ],
-   "img": "istanbul.jpg",
-   "b": "Без питания",
-   "p": 54211,
-   "u": "за 2 взрослых",
-   "d": "Стамбул · номер Economy Double Room.",
-   "src": "https://sletat.ru/hot-tour/saint_petersburg/turkey/istanbul/"
-  },
-  {
-   "id": "lola-hotel",
-   "n": "The Lola Hotel",
-   "t": "abroad",
-   "c": "Турция",
-   "dt": "5–8 декабря 2026 · 3 ночи",
-   "k": "2026-12-05",
-   "m": [
-    12
-   ],
-   "img": "istanbul.jpg",
-   "b": "2★ · без питания",
-   "p": 55501,
-   "u": "за 2 взрослых",
-   "d": "Стамбул · номер Economy Double.",
-   "src": "https://sletat.ru/hot-tour/saint_petersburg/turkey/istanbul/"
-  },
-  {
-   "id": "istanbul-dedem",
-   "n": "Istanbul Dedem Hotel",
-   "t": "abroad",
-   "c": "Турция",
-   "dt": "7–10 декабря 2026 · 3 ночи",
-   "k": "2026-12-07",
-   "m": [
-    12
-   ],
-   "img": "istanbul.jpg",
-   "b": "3★ · только завтрак",
-   "p": 56253,
-   "u": "за 2 взрослых",
-   "d": "Стамбул · номер Deluxe Room.",
-   "src": "https://sletat.ru/hot-tour/saint_petersburg/turkey/istanbul/"
-  },
-  {
-   "id": "crystal-plaza",
-   "n": "Crystal Plaza Hotel",
-   "t": "abroad",
-   "c": "ОАЭ",
-   "dt": "3–8 декабря 2026 · 5 ночей",
-   "k": "2026-12-03",
-   "m": [
-    12
-   ],
-   "img": "dubai.jpg",
-   "imgMode": "country",
-   "b": "2★ · только завтрак",
-   "p": 79742,
-   "u": "за 2 взрослых",
-   "d": "Шарджа · номер Standard.",
-   "src": "https://sletat.ru/hot-tour/saint_petersburg/uae/"
-  },
-  {
-   "id": "citymax-sharjah",
-   "n": "Citymax Sharjah",
-   "t": "abroad",
-   "c": "ОАЭ",
-   "dt": "3–8 декабря 2026 · 5 ночей",
-   "k": "2026-12-03",
-   "m": [
-    12
-   ],
-   "img": "dubai.jpg",
-   "imgMode": "country",
-   "b": "3★ · только завтрак",
-   "p": 80683,
-   "u": "за 2 взрослых",
-   "d": "Шарджа · номер Standard.",
-   "src": "https://sletat.ru/hot-tour/saint_petersburg/uae/"
-  },
-  {
-   "id": "royal-hotel-sharjah",
-   "n": "Royal Hotel",
-   "t": "abroad",
-   "c": "ОАЭ",
-   "dt": "3–8 декабря 2026 · 5 ночей",
-   "k": "2026-12-03",
-   "m": [
-    12
-   ],
-   "img": "dubai.jpg",
-   "imgMode": "country",
-   "b": "3★ · без питания",
-   "p": 82052,
-   "u": "за 2 взрослых",
-   "d": "Шарджа · номер Standard · 3-я линия, песок.",
-   "src": "https://sletat.ru/hot-tour/saint_petersburg/uae/"
-  },
-  {
-   "id": "ecotel-dahab",
-   "n": "Ecotel Dahab Bay View Resort",
-   "t": "abroad",
-   "c": "Египет",
-   "dt": "5–10 декабря 2026 · 5 ночей",
-   "k": "2026-12-05",
-   "m": [
-    12
-   ],
-   "img": "egypt.jpg",
-   "b": "4★ · завтрак и ужин",
-   "p": 81594,
-   "u": "за 2 взрослых",
-   "d": "Дахаб · номер Standard Sea View · 1-я линия, песок.",
-   "src": "https://sletat.ru/hot-tour/saint_petersburg/egypt/hotel_4/"
-  },
-  {
-   "id": "viking-club",
-   "n": "Viking Club",
-   "t": "abroad",
-   "c": "Египет",
-   "dt": "5–14 декабря 2026 · 9 ночей",
-   "k": "2026-12-05",
-   "m": [
-    12
-   ],
-   "img": "egypt.jpg",
-   "b": "4★ · всё включено",
-   "p": 85744,
-   "u": "за 2 взрослых",
-   "d": "Наама Бей · номер Standard · 3-я линия, песок.",
-   "src": "https://sletat.ru/hot-tour/saint_petersburg/egypt/hotel_4/"
-  },
-  {
-   "id": "dahab-bay-hotel",
-   "n": "Dahab Bay Hotel",
-   "t": "abroad",
-   "c": "Египет",
-   "dt": "5–10 декабря 2026 · 5 ночей",
-   "k": "2026-12-05",
-   "m": [
-    12
-   ],
-   "img": "egypt.jpg",
-   "b": "4★ · только завтрак",
-   "p": 86022,
-   "u": "за 2 взрослых",
-   "d": "Дахаб · номер Economy Double · 1-я линия.",
-   "src": "https://sletat.ru/hot-tour/saint_petersburg/egypt/hotel_4/"
-  },
   {
    "id": "custom",
    "n": "Индивидуальный подбор",
@@ -188,6 +32,171 @@
    "u": "",
    "d": "Санкт-Петербург и Ленобласть: музеи, дворцы, Выборг, Карелия.",
    "page": "/excursions/"
+  },
+  {
+   "id": "cnr-inci-hotel-1212",
+   "n": "Cnr Inci Hotel",
+   "t": "abroad",
+   "c": "Турция",
+   "dt": "12–15 декабря 2026 · 3 ночи",
+   "k": "2026-12-12",
+   "m": [
+    12
+   ],
+   "img": "istanbul.jpg",
+   "b": "3★ · без питания",
+   "p": 59593,
+   "u": "за 2 взрослых",
+   "d": "Турция · номер DELUXE DOUBLE OR TWIN ROOM WITH CITY VIEW.",
+   "src": "https://sletat.ru/hot-tour/saint_petersburg/turkey/istanbul/",
+   "auto": true
+  },
+  {
+   "id": "royal-inci-airport-hotel-1212",
+   "n": "Royal Inci Airport Hotel",
+   "t": "abroad",
+   "c": "Турция",
+   "dt": "12–15 декабря 2026 · 3 ночи",
+   "k": "2026-12-12",
+   "m": [
+    12
+   ],
+   "img": "istanbul.jpg",
+   "b": "3★ · без питания",
+   "p": 59877,
+   "u": "за 2 взрослых",
+   "d": "Турция · номер DELUXE DOUBLE OR TWIN.",
+   "src": "https://sletat.ru/hot-tour/saint_petersburg/turkey/istanbul/",
+   "auto": true
+  },
+  {
+   "id": "arkem-hotel-suite-1-1208",
+   "n": "Arkem Hotel & Suite - 1",
+   "t": "abroad",
+   "c": "Турция",
+   "dt": "8–11 декабря 2026 · 3 ночи",
+   "k": "2026-12-08",
+   "m": [
+    12
+   ],
+   "img": "istanbul.jpg",
+   "b": "2★ · без питания",
+   "p": 60106,
+   "u": "за 2 взрослых",
+   "d": "Турция · номер STANDARD ROOM, ,.",
+   "src": "https://sletat.ru/hot-tour/saint_petersburg/turkey/istanbul/",
+   "auto": true
+  },
+  {
+   "id": "concorde-deira-hotel-1210",
+   "n": "Concorde Deira Hotel",
+   "t": "abroad",
+   "c": "ОАЭ",
+   "dt": "10–17 декабря 2026 · 7 ночей",
+   "k": "2026-12-10",
+   "m": [
+    12
+   ],
+   "img": "dubai.jpg",
+   "imgMode": "country",
+   "b": "4★ · без питания",
+   "p": 83853,
+   "u": "за 2 взрослых",
+   "d": "ОАЭ.",
+   "src": "https://sletat.ru/hot-tour/saint_petersburg/uae/",
+   "auto": true
+  },
+  {
+   "id": "crystal-plaza-hotel-1208",
+   "n": "Crystal Plaza Hotel",
+   "t": "abroad",
+   "c": "ОАЭ",
+   "dt": "8–13 декабря 2026 · 5 ночей",
+   "k": "2026-12-08",
+   "m": [
+    12
+   ],
+   "img": "dubai.jpg",
+   "imgMode": "country",
+   "b": "2★ · только завтрак",
+   "p": 84375,
+   "u": "за 2 взрослых",
+   "d": "ОАЭ · номер Standard.",
+   "src": "https://sletat.ru/hot-tour/saint_petersburg/uae/",
+   "auto": true
+  },
+  {
+   "id": "citymax-sharjah-1208",
+   "n": "Citymax Sharjah",
+   "t": "abroad",
+   "c": "ОАЭ",
+   "dt": "8–13 декабря 2026 · 5 ночей",
+   "k": "2026-12-08",
+   "m": [
+    12
+   ],
+   "img": "dubai.jpg",
+   "imgMode": "country",
+   "b": "3★ · только завтрак",
+   "p": 84375,
+   "u": "за 2 взрослых",
+   "d": "ОАЭ · номер Standard.",
+   "src": "https://sletat.ru/hot-tour/saint_petersburg/uae/",
+   "auto": true
+  },
+  {
+   "id": "tivoli-hotel-aqua-park-1211",
+   "n": "Tivoli Hotel Aqua Park",
+   "t": "abroad",
+   "c": "Египет",
+   "dt": "11–14 декабря 2026 · 3 ночи",
+   "k": "2026-12-11",
+   "m": [
+    12
+   ],
+   "img": "egypt.jpg",
+   "b": "4★ · только завтрак",
+   "p": 68447,
+   "u": "за 2 взрослых",
+   "d": "Египет · номер Standard.",
+   "src": "https://sletat.ru/hot-tour/saint_petersburg/egypt/hotel_4/",
+   "auto": true
+  },
+  {
+   "id": "ecotel-dahab-bay-view-resort-1205",
+   "n": "Ecotel Dahab Bay View Resort",
+   "t": "abroad",
+   "c": "Египет",
+   "dt": "5–10 декабря 2026 · 5 ночей",
+   "k": "2026-12-05",
+   "m": [
+    12
+   ],
+   "img": "egypt.jpg",
+   "b": "4★ · только завтрак",
+   "p": 83565,
+   "u": "за 2 взрослых",
+   "d": "Египет · номер Standard Sea View Room.",
+   "src": "https://sletat.ru/hot-tour/saint_petersburg/egypt/hotel_4/",
+   "auto": true
+  },
+  {
+   "id": "dahab-bay-hotel-1205",
+   "n": "Dahab Bay Hotel",
+   "t": "abroad",
+   "c": "Египет",
+   "dt": "5–10 декабря 2026 · 5 ночей",
+   "k": "2026-12-05",
+   "m": [
+    12
+   ],
+   "img": "egypt.jpg",
+   "b": "4★ · только завтрак",
+   "p": 85090,
+   "u": "за 2 взрослых",
+   "d": "Египет · номер ECONOMY DOUBLE ROOM.",
+   "src": "https://sletat.ru/hot-tour/saint_petersburg/egypt/hotel_4/",
+   "auto": true
   }
  ]
 }
