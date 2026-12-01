@@ -11,6 +11,20 @@ import json, glob, os, html, datetime, re, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 os.chdir(ROOT)
+import hashlib
+
+
+def _asset_version():
+    h = hashlib.sha1()
+    for f in ("static/css/nova.css", "static/js/nova.js"):
+        h.update(open(f, "rb").read())
+    return h.hexdigest()[:8]
+
+
+ASSET_V = _asset_version()
+HERO_PRELOAD = ('<link rel="preload" as="image" href="/static/img/hero-wide.webp" type="image/webp" media="(min-width:701px)" fetchpriority="high">'
+                '<link rel="preload" as="image" href="/static/img/hero-wide-m.webp" type="image/webp" media="(max-width:700px)" fetchpriority="high">')
+
 import legal_texts
 
 LEGAL = json.load(open("data/legal.json", encoding="utf-8"))
@@ -134,9 +148,9 @@ def page(title, desc, path, body, countries, *, og="/static/img/og-banner.jpg", 
 <meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}"><meta property="og:url" content="{url}"><meta property="og:image" content="{BASE}{og}">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#00293b"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" type="image/png" sizes="32x32" href="/static/img/favicon-32.png"><link rel="icon" type="image/png" sizes="192x192" href="/static/img/favicon-192.png"><link rel="apple-touch-icon" href="/static/img/apple-touch-icon.png"><script>document.documentElement.className+=" js"</script>
-<link rel="stylesheet" href="/static/css/nova.css">{head}{ld}{METRIKA}</head>
+<link rel="stylesheet" href="/static/css/nova.css?v={ASSET_V}">{head}{ld}{METRIKA}</head>
 <body>{header(active)}<main id="main">{body}</main>{footer(countries)}{dialogs() if extra_dialogs else ""}{cookie_banner()}
-<script src="/static/js/nova.js" defer></script></body></html>'''
+<script src="/static/js/nova.js?v={ASSET_V}" defer></script></body></html>'''
 
 
 def fav_btn(key):
@@ -291,7 +305,7 @@ def build_catalog(countries):
     cards = "".join(country_card(c) for c in countries)
     conts = "".join(f'<option value="{e(x)}">{x}</option>' for x in CONTS)
     types = "".join(f'<option value="{k}">{v}</option>' for k, v in TYPES.items())
-    body = f'''<section class="nv-hero fx" style="--hero:url(/static/img/hero-crop.webp)"><div class="nv-wrap"><div class="nv-bc"><a href="/">Главная</a> / Страны</div><h1>Каталог стран</h1>
+    body = f'''<section class="nv-hero fx wide"><div class="nv-wrap"><div class="nv-bc"><a href="/">Главная</a> / Страны</div><h1>Каталог стран</h1>
 <p class="sub">Путеводители по направлениям: что посмотреть, где поесть, как добраться и когда ехать. Выберите страну — и подберём тур из Санкт-Петербурга.</p></div></section>
 <section class="nv-sec"><div class="nv-wrap">
 <div class="nv-filters"><div><label for="catQ">Поиск по названию</label><input id="catQ" type="search" placeholder="Например, Таиланд" autocomplete="off"></div>
@@ -327,7 +341,7 @@ def build_blog(posts, countries):
         cards += (f'<a class="nv-card nv-reveal" href="/blog/{p["slug"]}/" data-cat="{e(p["category"])}"><div class="nv-ph" style="--c1:{p.get("c1", "#0e9aa7")};--c2:{p.get("c2", "#f28c28")};aspect-ratio:16/9">'
                   f'{img_tag(p["cover"], p["title"], w=640, h=360) if p.get("cover") else ""}<span class="ttl" style="font-size:22px">{e(p["category"])}</span></div>'
                   f'<div class="nv-cb"><h3>{e(p["title"])}</h3><p>{e(p["desc"])}</p><div class="nv-meta"><span>{fmt_date(p["published"])}</span></div></div></a>')
-    body = f'''<section class="nv-hero fx" style="--hero:url(/static/img/hero-crop.webp)"><div class="nv-wrap"><div class="nv-bc"><a href="/">Главная</a> / Журнал</div><h1>Nova Travel Journal</h1><p class="sub">Советы, маршруты и идеи для путешествий — без воды и выдуманных цен.</p></div></section>
+    body = f'''<section class="nv-hero fx wide"><div class="nv-wrap"><div class="nv-bc"><a href="/">Главная</a> / Журнал</div><h1>Nova Travel Journal</h1><p class="sub">Советы, маршруты и идеи для путешествий — без воды и выдуманных цен.</p></div></section>
 <section class="nv-sec"><div class="nv-wrap"><div class="nv-chips" id="blogCats"><button class="on" data-cat="">Все</button>{cats}</div>
 <div class="nv-grid" id="blogGrid">{cards}</div><div class="nv-empty" id="blogEmpty">В этой рубрике пока нет статей — скоро появятся.</div></div></section>
 {BLOGJS}'''
@@ -344,7 +358,7 @@ def build_post(p, posts, countries):
     cta_name = cname.get(first, "Подбор тура")
     others = [x for x in posts if x["slug"] != p["slug"]][:3]
     more = "".join(f'<a class="nv-tile" href="/blog/{x["slug"]}/" style="text-decoration:none"><h3>{e(x["title"])}</h3><p>{e(x["desc"])}</p></a>' for x in others)
-    body = f'''<section class="nv-hero fx" style="--hero:url(/static/img/hero-crop.webp)"><div class="nv-wrap"><div class="nv-bc"><a href="/">Главная</a> / <a href="/blog/">Журнал</a></div><div class="nv-eyebrow" style="color:#ffb454">{e(p["category"])}</div><h1 style="font-size:clamp(30px,5vw,52px)">{e(p["title"])}</h1>
+    body = f'''<section class="nv-hero fx wide"><div class="nv-wrap"><div class="nv-bc"><a href="/">Главная</a> / <a href="/blog/">Журнал</a></div><div class="nv-eyebrow" style="color:#ffb454">{e(p["category"])}</div><h1 style="font-size:clamp(30px,5vw,52px)">{e(p["title"])}</h1>
 <p class="sub">{e(p["desc"])}</p><div class="facts"><span>Опубликовано: {fmt_date(p["published"])}</span><span>Обновлено: {fmt_date(p["updated"])}</span></div></div></section>
 <section class="nv-sec"><div class="nv-wrap"><article class="nv-post">{body_html}
 {('<h2>Полезные ссылки</h2><ul class="nv-list">' + links + '</ul>') if links else ''}
@@ -488,7 +502,7 @@ def build_about(countries):
         f'''<article class="nv-sight"><h3>{e(b["h"])}</h3><p>{e(b["d"])}</p><a href="{e(b["href"])}" class="nv-src"><b>{e(b["link"])} →</b></a></article>'''
         for b in a["blocks"])
     work = "".join(f"<p>{e(x)}</p>" for x in a["work"])
-    body = f'''<section class="nv-hero fx" style="--hero:url(/static/img/hero-crop.webp)"><div class="nv-wrap"><div class="nv-bc"><a href="/">Главная</a> / О нас</div>
+    body = f'''<section class="nv-hero fx wide"><div class="nv-wrap"><div class="nv-bc"><a href="/">Главная</a> / О нас</div>
 <h1>{e(a["h1"])}</h1><p class="sub">{e(a["lead"])}</p>
 <div class="facts"><span>Больше 60 стран</span><span>{len(countries)} путеводителей по странам</span><span>Горящие туры из Санкт-Петербурга</span></div>
 <div class="acts"><button class="nv-btn" data-nv-book="Подбор тура">Подобрать тур</button><a class="nv-btn ghost" href="/countries/">Путеводители</a></div></div></section>
@@ -498,7 +512,7 @@ def build_about(countries):
 <button class="nv-btn" data-nv-book="Подбор тура">Оставить заявку</button> <a class="nv-btn ghost" href="https://t.me/Novotoursaibot" target="_blank" rel="noopener" data-g="ai">Написать ИИ-менеджеру</a></div></div></section>'''
     ld = [{"@context": "https://schema.org", "@type": "AboutPage", "name": "О Novo Tours", "url": BASE + "/about/"}]
     return page(a["title"], a["meta"], "/about/", body, countries, jsonld=ld, active="/about/",
-                head='<link rel="preload" as="image" href="/static/img/hero-crop.webp" type="image/webp" fetchpriority="high">')
+                head=HERO_PRELOAD)
 
 
 def _hero_style(item):
@@ -654,7 +668,7 @@ def build_home(countries, posts, reviews):
     bt = "".join(f'<div class="nv-tile nv-reveal">{ic(i)}<h3>{t}</h3><p>{d}</p></div>' for i, t, d in ben)
     tours = tours_section(load_tours())
     faq = "".join(f"<details><summary>{e(q)}</summary><p>{e(a)}</p></details>" for q, a in FAQ)
-    body = f'''<section class="nv-hero fx" style="--hero:url(/static/img/hero-crop.webp)"><div class="nv-wrap">
+    body = f'''<section class="nv-hero fx wide"><div class="nv-wrap">
 <div class="nv-eyebrow" style="color:#ffb454">Novo Tours · Discover the World</div><h1>Мир ближе, чем кажется</h1>
 <p class="sub">Путешествия и открытия: путеводители по странам, горящие туры из Санкт-Петербурга и маршруты, собранные под вас.</p>
 <div class="acts"><a class="nv-btn" href="#tours">Найти путешествие</a><a class="nv-btn ghost" href="/countries/">Исследовать страны</a></div>
@@ -688,7 +702,7 @@ def build_home(countries, posts, reviews):
           {"@context": "https://schema.org", "@type": "WebSite", "name": "Novo Tours", "url": BASE + "/"}]
     html_out = page("Novo Tours — туры из Санкт-Петербурга, путеводители по странам", "Мир ближе, чем кажется: путеводители по странам, горящие туры из Санкт-Петербурга, экскурсии и индивидуальные маршруты. Новоселье, ул. Невская, 15к1. Ежедневно 9:00–21:00.",
                     "/", body, countries, jsonld=ld + [faq_jsonld()], active="/", 
-                    head='<link rel="preload" as="image" href="/static/img/hero-crop.webp" type="image/webp" fetchpriority="high">')
+                    head=HERO_PRELOAD)
     return html_out
 
 
@@ -715,10 +729,10 @@ def build_legal(countries):
 
 def build_misc(countries, posts):
     # избранное
-    body = '''<section class="nv-hero fx" style="--hero:url(/static/img/hero-crop.webp)"><div class="nv-wrap"><h1>Избранное</h1><p class="sub">Страны и места, которые вы сохранили. Хранятся только в вашем браузере — регистрация не нужна.</p></div></section>
+    body = '''<section class="nv-hero fx wide"><div class="nv-wrap"><h1>Избранное</h1><p class="sub">Страны и места, которые вы сохранили. Хранятся только в вашем браузере — регистрация не нужна.</p></div></section>
 <section class="nv-sec"><div class="nv-wrap"><div id="favList"><noscript>Для избранного нужен JavaScript.</noscript></div></div></section>'''
     write("favorites/index.html", page("Избранное — Novo Tours", "Ваши сохранённые страны и места.", "/favorites/", body, countries, active="/favorites/", noindex=True))
-    nf = '''<section class="nv-hero fx" style="--hero:url(/static/img/hero-crop.webp)"><div class="nv-wrap"><h1>Страница не найдена</h1><p class="sub">Возможно, ссылка устарела. Загляните в каталог стран или оставьте заявку — подберём поездку.</p>
+    nf = '''<section class="nv-hero fx wide"><div class="nv-wrap"><h1>Страница не найдена</h1><p class="sub">Возможно, ссылка устарела. Загляните в каталог стран или оставьте заявку — подберём поездку.</p>
 <div class="acts"><a class="nv-btn" href="/countries/">Каталог стран</a><a class="nv-btn ghost" href="/">На главную</a></div></div></section>'''
     write("404.html", page("Страница не найдена — Novo Tours", "Страница не найдена.", "/404.html", nf, countries, noindex=True))
     urls = [("/", "1.0"), ("/countries/", "0.9"), ("/blog/", "0.7"), ("/hot-tours.html", "0.6"), ("/new-year.html", "0.6")]

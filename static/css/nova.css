@@ -151,3 +151,13 @@ details{background:#fff;border-radius:var(--rs);padding:14px 18px;margin-bottom:
 .nv-req{margin:8px 0 0;font-size:12.5px}
 
 .nv-post ul{margin:0 0 16px}.nv-post li{margin:6px 0}
+
+/* подвал: список стран не должен получать белую карточку от общего стиля details (FAQ) */
+.nv-footer details.nv-fcountries{background:none!important;box-shadow:none!important;border-radius:0;padding:0;margin:0}
+.nv-footer .nv-fcountries ul{padding:0}
+.nv-footer .nv-fcountries a{color:#cfe3e6}
+.nv-footer .nv-fcountries a:hover{color:var(--o)}
+
+/* широкий баннер шапки: на ПК картинка на всю ширину (самолёт виден целиком), слева лёгкое затемнение под заголовок */
+.nv-hero.fx.wide{background:linear-gradient(90deg,rgba(0,41,59,.5) 0%,rgba(0,41,59,.28) 34%,rgba(0,41,59,0) 60%),url(/static/img/hero-wide.webp) right 25%/cover no-repeat,var(--navy)}
+@media(max-width:700px){.nv-hero.fx.wide{padding-top:236px;background:linear-gradient(180deg,rgba(0,41,59,0) 0,rgba(0,41,59,0) 140px,rgba(0,41,59,.6) 235px,#00293b 300px),url(/static/img/hero-wide-m.webp) center top/100% auto no-repeat,var(--navy)}}
