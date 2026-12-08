@@ -1,5 +1,5 @@
 {
- "checked": "7 декабря 2026",
+ "checked": "8 декабря 2026",
  "source_label": "Sletat.ru",
  "source_url": "https://sletat.ru/hot-tour/saint_petersburg/",
  "pax_note": "за 2 взрослых",
@@ -34,150 +34,114 @@
    "page": "/excursions/"
   },
   {
-   "id": "avist-hotel-avcilar-1213",
-   "n": "Avist Hotel Avcilar",
+   "id": "the-laila-hotel-1212",
+   "n": "The Laila Hotel",
    "t": "abroad",
    "c": "Турция",
-   "dt": "13–16 декабря 2026 · 3 ночи",
-   "k": "2026-12-13",
+   "dt": "12–15 декабря 2026 · 3 ночи",
+   "k": "2026-12-12",
    "m": [
     12
    ],
    "img": "istanbul.jpg",
-   "b": "без питания",
-   "p": 55328,
+   "b": "3★ · только завтрак",
+   "p": 50510,
    "u": "за 2 взрослых",
-   "d": "Турция · номер STANDARD ROOM, CITY VIEW,.",
+   "d": "Турция · номер Economy Room.",
    "src": "https://sletat.ru/hot-tour/saint_petersburg/turkey/istanbul/",
    "auto": true
   },
   {
-   "id": "express-inci-airport-hotel-1213",
-   "n": "Express Inci Airport Hotel",
+   "id": "the-zanadu-1212",
+   "n": "The Zanadu",
    "t": "abroad",
    "c": "Турция",
-   "dt": "13–16 декабря 2026 · 3 ночи",
-   "k": "2026-12-13",
+   "dt": "12–15 декабря 2026 · 3 ночи",
+   "k": "2026-12-12",
    "m": [
     12
    ],
    "img": "istanbul.jpg",
-   "b": "3★ · без питания",
-   "p": 55946,
+   "b": "3★ · только завтрак",
+   "p": 50510,
    "u": "за 2 взрослых",
-   "d": "Турция · номер DOUBLE OR TWIN DELUXE.",
+   "d": "Турция · номер Economy Room.",
    "src": "https://sletat.ru/hot-tour/saint_petersburg/turkey/istanbul/",
    "auto": true
   },
   {
-   "id": "heaven-inn-airport-hotel-1213",
-   "n": "Heaven Inn Airport Hotel",
+   "id": "the-lola-hotel-1212",
+   "n": "The Lola Hotel",
    "t": "abroad",
    "c": "Турция",
-   "dt": "13–16 декабря 2026 · 3 ночи",
-   "k": "2026-12-13",
+   "dt": "12–15 декабря 2026 · 3 ночи",
+   "k": "2026-12-12",
    "m": [
     12
    ],
    "img": "istanbul.jpg",
-   "b": "3★ · без питания",
-   "p": 56138,
+   "b": "2★ · без питания",
+   "p": 50882,
    "u": "за 2 взрослых",
-   "d": "Турция · номер DELUXE DOUBLE ROOM.",
+   "d": "Турция · номер Economy Double.",
    "src": "https://sletat.ru/hot-tour/saint_petersburg/turkey/istanbul/",
    "auto": true
   },
   {
-   "id": "concorde-deira-hotel-1216",
-   "n": "Concorde Deira Hotel",
-   "t": "abroad",
-   "c": "ОАЭ",
-   "dt": "16–23 декабря 2026 · 7 ночей",
-   "k": "2026-12-16",
-   "m": [
-    12
-   ],
-   "img": "dubai.jpg",
-   "imgMode": "country",
-   "b": "4★ · без питания",
-   "p": 76937,
-   "u": "за 2 взрослых",
-   "d": "ОАЭ.",
-   "src": "https://sletat.ru/hot-tour/saint_petersburg/uae/",
-   "auto": true
-  },
-  {
-   "id": "citymax-sharjah-1209",
+   "id": "citymax-sharjah-1212",
    "n": "Citymax Sharjah",
    "t": "abroad",
    "c": "ОАЭ",
-   "dt": "9–15 декабря 2026 · 6 ночей",
-   "k": "2026-12-09",
+   "dt": "12–17 декабря 2026 · 5 ночей",
+   "k": "2026-12-12",
    "m": [
     12
    ],
    "img": "dubai.jpg",
    "imgMode": "country",
    "b": "3★ · только завтрак",
-   "p": 80900,
+   "p": 71515,
    "u": "за 2 взрослых",
    "d": "ОАЭ · номер Standard.",
    "src": "https://sletat.ru/hot-tour/saint_petersburg/uae/",
    "auto": true
   },
   {
-   "id": "red-castle-hotel-1209",
+   "id": "crystal-plaza-hotel-1212",
+   "n": "Crystal Plaza Hotel",
+   "t": "abroad",
+   "c": "ОАЭ",
+   "dt": "12–17 декабря 2026 · 5 ночей",
+   "k": "2026-12-12",
+   "m": [
+    12
+   ],
+   "img": "dubai.jpg",
+   "imgMode": "country",
+   "b": "2★ · только завтрак",
+   "p": 72987,
+   "u": "за 2 взрослых",
+   "d": "ОАЭ · номер Standard.",
+   "src": "https://sletat.ru/hot-tour/saint_petersburg/uae/",
+   "auto": true
+  },
+  {
+   "id": "red-castle-hotel-1212",
    "n": "Red Castle Hotel",
    "t": "abroad",
    "c": "ОАЭ",
-   "dt": "9–15 декабря 2026 · 6 ночей",
-   "k": "2026-12-09",
+   "dt": "12–17 декабря 2026 · 5 ночей",
+   "k": "2026-12-12",
    "m": [
     12
    ],
    "img": "dubai.jpg",
    "imgMode": "country",
    "b": "4★ · без питания",
-   "p": 82201,
+   "p": 73420,
    "u": "за 2 взрослых",
    "d": "ОАЭ · номер Deluxe Suite.",
    "src": "https://sletat.ru/hot-tour/saint_petersburg/uae/",
-   "auto": true
-  },
-  {
-   "id": "swiss-heaven-sharming-inn-hotel-1210",
-   "n": "Swiss Heaven Sharming Inn Hotel",
-   "t": "abroad",
-   "c": "Египет",
-   "dt": "10–16 декабря 2026 · 6 ночей",
-   "k": "2026-12-10",
-   "m": [
-    12
-   ],
-   "img": "egypt.jpg",
-   "b": "4★ · всё включено",
-   "p": 60405,
-   "u": "за 2 взрослых",
-   "d": "Египет · номер Standard Room.",
-   "src": "https://sletat.ru/hot-tour/saint_petersburg/egypt/hotel_4/",
-   "auto": true
-  },
-  {
-   "id": "verginia-sharm-resort-aqua-park-1210",
-   "n": "Verginia Sharm Resort & Aqua Park",
-   "t": "abroad",
-   "c": "Египет",
-   "dt": "10–16 декабря 2026 · 6 ночей",
-   "k": "2026-12-10",
-   "m": [
-    12
-   ],
-   "img": "egypt.jpg",
-   "b": "4★ · только завтрак",
-   "p": 68388,
-   "u": "за 2 взрослых",
-   "d": "Египет · номер Standard Garden View.",
-   "src": "https://sletat.ru/hot-tour/saint_petersburg/egypt/hotel_4/",
    "auto": true
   },
   {
@@ -192,9 +156,45 @@
    ],
    "img": "egypt.jpg",
    "b": "4★ · только завтрак",
-   "p": 68654,
+   "p": 66729,
    "u": "за 2 взрослых",
    "d": "Египет · номер Standard Sea View.",
+   "src": "https://sletat.ru/hot-tour/saint_petersburg/egypt/hotel_4/",
+   "auto": true
+  },
+  {
+   "id": "mirage-bay-resort-aquapark-1210",
+   "n": "Mirage Bay Resort & Aquapark",
+   "t": "abroad",
+   "c": "Египет",
+   "dt": "10–16 декабря 2026 · 6 ночей",
+   "k": "2026-12-10",
+   "m": [
+    12
+   ],
+   "img": "egypt.jpg",
+   "b": "4★ · всё включено",
+   "p": 71442,
+   "u": "за 2 взрослых",
+   "d": "Египет · номер STANDARD ROOM.",
+   "src": "https://sletat.ru/hot-tour/saint_petersburg/egypt/hotel_4/",
+   "auto": true
+  },
+  {
+   "id": "moreno-horizon-spa-resort-1210",
+   "n": "Moreno Horizon Spa & Resort",
+   "t": "abroad",
+   "c": "Египет",
+   "dt": "10–16 декабря 2026 · 6 ночей",
+   "k": "2026-12-10",
+   "m": [
+    12
+   ],
+   "img": "egypt.jpg",
+   "b": "4★ · всё включено",
+   "p": 75005,
+   "u": "за 2 взрослых",
+   "d": "Египет · номер STANDARD ROOM.",
    "src": "https://sletat.ru/hot-tour/saint_petersburg/egypt/hotel_4/",
    "auto": true
   }
