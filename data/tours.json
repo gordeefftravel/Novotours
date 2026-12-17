@@ -1,5 +1,5 @@
 {
- "checked": "16 декабря 2026",
+ "checked": "17 декабря 2026",
  "source_label": "Sletat.ru",
  "source_url": "https://sletat.ru/hot-tour/saint_petersburg/",
  "pax_note": "за 2 взрослых",
@@ -34,137 +34,120 @@
    "page": "/excursions/"
   },
   {
-   "id": "royal-luxury-suites-hotel-1221",
-   "n": "Royal Luxury Suites Hotel",
+   "id": "grand-vatan-1220",
+   "n": "Grand Vatan",
    "t": "abroad",
    "c": "Турция",
-   "dt": "21–24 декабря 2026 · 3 ночи",
-   "k": "2026-12-21",
-   "m": [
-    12
-   ],
-   "img": "istanbul.jpg",
-   "b": "3★ · без питания",
-   "p": 60829,
-   "u": "за 2 взрослых",
-   "d": "Турция · номер ECONOMY ROOM.",
-   "src": "https://sletat.ru/hot-tour/saint_petersburg/turkey/istanbul/",
-   "auto": true
-  },
-  {
-   "id": "akyildiz-hotel-1220",
-   "n": "Akyildiz Hotel",
-   "t": "abroad",
-   "c": "Турция",
-   "dt": "20–23 декабря 2026 · 3 ночи",
+   "dt": "20–24 декабря 2026 · 4 ночи",
    "k": "2026-12-20",
    "m": [
     12
    ],
    "img": "istanbul.jpg",
    "b": "3★ · только завтрак",
-   "p": 61140,
+   "p": 68616,
    "u": "за 2 взрослых",
-   "d": "Турция · номер Standard Room.",
+   "d": "Турция · номер Standard.",
    "src": "https://sletat.ru/hot-tour/saint_petersburg/turkey/istanbul/",
    "auto": true
   },
   {
-   "id": "the-hera-premium-hotels-1221",
-   "n": "The Hera Premium Hotels",
+   "id": "ada-antik-otel-1223",
+   "n": "Ada Antik Otel",
    "t": "abroad",
    "c": "Турция",
-   "dt": "21–24 декабря 2026 · 3 ночи",
-   "k": "2026-12-21",
+   "dt": "23–30 декабря 2026 · 7 ночей",
+   "k": "2026-12-23",
    "m": [
     12
    ],
    "img": "istanbul.jpg",
-   "b": "4★ · без питания",
-   "p": 61619,
+   "b": "без питания",
+   "p": 69691,
    "u": "за 2 взрослых",
-   "d": "Турция · номер STANDARD ROOM, GARDEN VIEW,.",
+   "d": "Турция · номер ECONOMY DOUBLE ROOM , 1 QUEEN BED.",
    "src": "https://sletat.ru/hot-tour/saint_petersburg/turkey/istanbul/",
    "auto": true
   },
   {
-   "id": "al-hayat-hotel-suites-1225",
-   "n": "Al Hayat Hotel Suites",
+   "id": "a-la-sofia-hotel-1220",
+   "n": "A'la Sofia Hotel",
+   "t": "abroad",
+   "c": "Турция",
+   "dt": "20–24 декабря 2026 · 4 ночи",
+   "k": "2026-12-20",
+   "m": [
+    12
+   ],
+   "img": "istanbul.jpg",
+   "b": "3★ · только завтрак",
+   "p": 70999,
+   "u": "за 2 взрослых",
+   "d": "Турция · номер Standard.",
+   "src": "https://sletat.ru/hot-tour/saint_petersburg/turkey/istanbul/",
+   "auto": true
+  },
+  {
+   "id": "citymax-sharjah-1225",
+   "n": "Citymax Sharjah",
    "t": "abroad",
    "c": "ОАЭ",
-   "dt": "25–30 декабря 2026 · 5 ночей",
+   "dt": "25–31 декабря 2026 · 6 ночей",
    "k": "2026-12-25",
    "m": [
     12
    ],
    "img": "dubai.jpg",
    "imgMode": "country",
-   "b": "4★ · только завтрак",
-   "p": 74544,
+   "b": "3★ · только завтрак",
+   "p": 77978,
    "u": "за 2 взрослых",
    "d": "ОАЭ · номер Standard Room.",
    "src": "https://sletat.ru/hot-tour/saint_petersburg/uae/",
    "auto": true
   },
   {
-   "id": "city-hotel-ras-al-khaimah-1225",
-   "n": "City Hotel Ras Al Khaimah",
+   "id": "al-seef-1225",
+   "n": "Al Seef",
    "t": "abroad",
    "c": "ОАЭ",
-   "dt": "25–30 декабря 2026 · 5 ночей",
+   "dt": "25 декабря – 1 января 2027 · 7 ночей",
+   "k": "2026-12-25",
+   "m": [
+    1,
+    12
+   ],
+   "img": "dubai.jpg",
+   "imgMode": "country",
+   "b": "3★ · без питания",
+   "p": 80479,
+   "u": "за 2 взрослых",
+   "d": "ОАЭ · номер Standard Room.",
+   "src": "https://sletat.ru/hot-tour/saint_petersburg/uae/",
+   "auto": true
+  },
+  {
+   "id": "verona-resort-sharjah-1225",
+   "n": "Verona Resort Sharjah",
+   "t": "abroad",
+   "c": "ОАЭ",
+   "dt": "25–31 декабря 2026 · 6 ночей",
    "k": "2026-12-25",
    "m": [
     12
    ],
    "img": "dubai.jpg",
    "imgMode": "country",
-   "b": "4★ · только завтрак",
-   "p": 75660,
+   "b": "2★ · только завтрак",
+   "p": 83325,
    "u": "за 2 взрослых",
-   "d": "ОАЭ.",
+   "d": "ОАЭ · номер Standard Room.",
    "src": "https://sletat.ru/hot-tour/saint_petersburg/uae/",
    "auto": true
   },
   {
-   "id": "holiday-inn-express-dubai-safa-park-1225",
-   "n": "Holiday Inn Express Dubai Safa Park",
-   "t": "abroad",
-   "c": "ОАЭ",
-   "dt": "25–30 декабря 2026 · 5 ночей",
-   "k": "2026-12-25",
-   "m": [
-    12
-   ],
-   "img": "dubai.jpg",
-   "imgMode": "country",
-   "b": "3★ · только завтрак",
-   "p": 76604,
-   "u": "за 2 взрослых",
-   "d": "ОАЭ · номер Standard Room With Sofa Bed.",
-   "src": "https://sletat.ru/hot-tour/saint_petersburg/uae/",
-   "auto": true
-  },
-  {
-   "id": "the-palace-beach-hotel-1219",
-   "n": "The Palace Beach Hotel",
-   "t": "abroad",
-   "c": "Египет",
-   "dt": "19–29 декабря 2026 · 10 ночей",
-   "k": "2026-12-19",
-   "m": [
-    12
-   ],
-   "img": "egypt.jpg",
-   "b": "4★ · всё включено",
-   "p": 66799,
-   "u": "за 2 взрослых",
-   "d": "Египет · номер Standard Garden View Room.",
-   "src": "https://sletat.ru/hot-tour/saint_petersburg/egypt/hotel_4/",
-   "auto": true
-  },
-  {
-   "id": "sunrise-serano-club-1220",
-   "n": "Sunrise Serano Club",
+   "id": "sunrise-serano-aqua-park-resort-1220",
+   "n": "Sunrise Serano Aqua Park Resort",
    "t": "abroad",
    "c": "Египет",
    "dt": "20–24 декабря 2026 · 4 ночи",
@@ -174,15 +157,15 @@
    ],
    "img": "egypt.jpg",
    "b": "4★ · всё включено",
-   "p": 72379,
+   "p": 55970,
    "u": "за 2 взрослых",
-   "d": "Египет · номер Club Room Back View.",
+   "d": "Египет.",
    "src": "https://sletat.ru/hot-tour/saint_petersburg/egypt/hotel_4/",
    "auto": true
   },
   {
-   "id": "sunrise-alora-aqua-park-resort-1220",
-   "n": "SUNRISE Alora Aqua Park Resort",
+   "id": "sunrise-azalea-aqua-park-resort-1220",
+   "n": "Sunrise Azalea Aqua Park Resort",
    "t": "abroad",
    "c": "Египет",
    "dt": "20–24 декабря 2026 · 4 ночи",
@@ -192,9 +175,27 @@
    ],
    "img": "egypt.jpg",
    "b": "4★ · всё включено",
-   "p": 76193,
+   "p": 55970,
    "u": "за 2 взрослых",
-   "d": "Египет · номер Standard Back View.",
+   "d": "Египет.",
+   "src": "https://sletat.ru/hot-tour/saint_petersburg/egypt/hotel_4/",
+   "auto": true
+  },
+  {
+   "id": "coral-beach-hotel-hurghada-1220",
+   "n": "Coral Beach Hotel Hurghada",
+   "t": "abroad",
+   "c": "Египет",
+   "dt": "20–24 декабря 2026 · 4 ночи",
+   "k": "2026-12-20",
+   "m": [
+    12
+   ],
+   "img": "egypt.jpg",
+   "b": "4★ · всё включено",
+   "p": 57744,
+   "u": "за 2 взрослых",
+   "d": "Египет · номер Standard Garden View.",
    "src": "https://sletat.ru/hot-tour/saint_petersburg/egypt/hotel_4/",
    "auto": true
   }
