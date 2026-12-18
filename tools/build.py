@@ -22,6 +22,7 @@ def _asset_version():
 
 
 ASSET_V = _asset_version()
+FAV_V = hashlib.sha1(b"".join(open(f, "rb").read() for f in ("favicon.ico", "static/img/favicon-32.png", "static/img/favicon-192.png", "static/img/apple-touch-icon.png"))).hexdigest()[:8]
 HERO_PRELOAD = ('<link rel="preload" as="image" href="/static/img/hero-wide.webp" type="image/webp" media="(min-width:701px)" fetchpriority="high">'
                 '<link rel="preload" as="image" href="/static/img/hero-wide-m.webp" type="image/webp" media="(max-width:700px)" fetchpriority="high">')
 
@@ -101,11 +102,11 @@ def footer(countries):
     cl = "".join(f'<li><a href="/countries/{c["slug"]}/">{e(c["name"])}</a></li>' for c in countries[:8])
     cl2 = "".join(f'<li><a href="/countries/{c["slug"]}/">{e(c["name"])}</a></li>' for c in countries[8:])
     return f'''<footer class="nv-footer" id="contacts"><div class="nv-wrap">
-<div class="nv-fcols"><div><a class="nv-brand" href="/"><picture><source type="image/webp" srcset="/static/img/logo-icon.webp"><img src="/static/img/logo-icon.png" alt="" width="62" height="42" loading="lazy"></picture><b>Novo<i>Tours</i></b></a>
+<div class="nv-fcols"><div><a class="nv-brand" href="/" aria-label="Novo Tours — главная"><picture><source type="image/webp" srcset="/static/img/logo-icon.webp"><img src="/static/img/logo-icon.png" alt="" width="62" height="42" loading="lazy"></picture><b>Novo<i>Tours</i></b></a>
 <p>Туры из Санкт-Петербурга, экскурсии по России и индивидуальные маршруты. Discover the World.</p>
 <p>г. Новоселье, ул. Невская, 15к1<br>Ежедневно 9:00–21:00 · <a href="https://yandex.ru/maps/?text=%D0%9D%D0%BE%D0%B2%D0%BE%D1%81%D0%B5%D0%BB%D1%8C%D0%B5%2C%20%D0%9D%D0%B5%D0%B2%D1%81%D0%BA%D0%B0%D1%8F%2015%D0%BA1" target="_blank" rel="noopener">на карте</a></p></div>
 <div><details class="nv-fcountries"><summary>Страны</summary><ul>{cl}{cl2}<li><a href="/countries/"><b>Все страны →</b></a></li></ul></details></div>
-<div><h4>Разделы</h4><ul><li><a href="/blog/">Nova Travel Journal</a></li><li><a href="/#tours">Горящие туры</a></li><li><a href="/hot-tours.html">Подборка горящих</a></li><li><a href="/new-year.html">Новый год</a></li><li><a href="/favorites/">Избранное</a></li><li><a href="/excursions/">Экскурсии с гидом</a></li><li><a href="/russia/">Экскурсии по СПб и области</a></li><li><a href="/about/">О нас</a></li><li><a href="/privacy/">Политика обработки ПДн</a></li><li><a href="/consent/">Согласие на обработку ПДн</a></li><li><a href="#" data-ck-open>Настройки cookie</a></li></ul></div></div>
+<div><h4>Разделы</h4><ul><li><a href="/blog/">Novo Travel Journal</a></li><li><a href="/#tours">Горящие туры</a></li><li><a href="/hot-tours.html">Подборка горящих</a></li><li><a href="/new-year.html">Новый год</a></li><li><a href="/favorites/">Избранное</a></li><li><a href="/excursions/">Экскурсии с гидом</a></li><li><a href="/russia/">Экскурсии по СПб и области</a></li><li><a href="/about/">О нас</a></li><li><a href="/privacy/">Политика обработки ПДн</a></li><li><a href="/consent/">Согласие на обработку ПДн</a></li><li><a href="#" data-ck-open>Настройки cookie</a></li></ul></div></div>
 <div class="nv-ct"><a href="https://t.me/Novotoursaibot" target="_blank" rel="noopener" data-g="ai">{ic("chat", "")}ИИ-менеджер</a><a href="https://max.ru/u/f9LHodD0cOJ_UcgmDh1PoygO82yH6kYgnsktMBOxpq2aJs4omzDmRsvX6pQ" target="_blank" rel="noopener" data-g="max">{ic("chat", "")}Max</a><a href="mailto:Nowotours@gmail.com" data-g="mail">{ic("mail", "")}Nowotours@gmail.com</a></div>
 <p class="nv-src nv-req" style="color:#8fb3bb">{legal_texts.requisites_html(LEGAL)}</p>
 <p class="nv-src" style="color:#8fb3bb">© 2026 Novo Tours. Цены и условия туров указаны ориентировочно и подтверждаются менеджером перед оплатой.</p></div></footer>
@@ -147,7 +148,7 @@ def page(title, desc, path, body, countries, *, og="/static/img/og-banner.jpg", 
 <meta property="og:site_name" content="{SITE}"><meta property="og:type" content="{og_type}"><meta property="og:locale" content="ru_RU">
 <meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}"><meta property="og:url" content="{url}"><meta property="og:image" content="{BASE}{og}">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#00293b"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" type="image/png" sizes="32x32" href="/static/img/favicon-32.png"><link rel="icon" type="image/png" sizes="192x192" href="/static/img/favicon-192.png"><link rel="apple-touch-icon" href="/static/img/apple-touch-icon.png"><script>document.documentElement.className+=" js"</script>
+<meta name="theme-color" content="#00293b"><link rel="icon" href="/favicon.ico?v={FAV_V}" sizes="any"><link rel="icon" type="image/png" sizes="32x32" href="/static/img/favicon-32.png?v={FAV_V}"><link rel="icon" type="image/png" sizes="192x192" href="/static/img/favicon-192.png?v={FAV_V}"><link rel="apple-touch-icon" href="/static/img/apple-touch-icon.png?v={FAV_V}"><script>document.documentElement.className+=" js"</script>
 <link rel="stylesheet" href="/static/css/nova.css?v={ASSET_V}">{head}{ld}{METRIKA}</head>
 <body>{header(active)}<main id="main">{body}</main>{footer(countries)}{dialogs() if extra_dialogs else ""}{cookie_banner()}
 <script src="/static/js/nova.js?v={ASSET_V}" defer></script></body></html>'''
@@ -338,15 +339,17 @@ def build_blog(posts, countries):
     cats = "".join(f'<button data-cat="{e(x)}">{x}</button>' for x in BLOG_CATS)
     cards = ""
     for p in posts:
-        cards += (f'<a class="nv-card nv-reveal" href="/blog/{p["slug"]}/" data-cat="{e(p["category"])}"><div class="nv-ph" style="--c1:{p.get("c1", "#0e9aa7")};--c2:{p.get("c2", "#f28c28")};aspect-ratio:16/9">'
-                  f'{img_tag(p["cover"], p["title"], w=640, h=360) if p.get("cover") else ""}<span class="ttl" style="font-size:22px">{e(p["category"])}</span></div>'
+        ph = (img_tag(p["cover"], p["title"], w=600, h=400) if p.get("cover")
+              else f'<span class="ttl" style="font-size:22px">{e(p["category"])}</span>')  # у карточек с обложкой категория не нужна: заголовок уже на картинке
+        cards += (f'<a class="nv-card nv-reveal" href="/blog/{p["slug"]}/" data-cat="{e(p["category"])}"><div class="nv-ph" style="--c1:{p.get("c1", "#0e9aa7")};--c2:{p.get("c2", "#f28c28")};aspect-ratio:3/2">'
+                  f'{ph}</div>'
                   f'<div class="nv-cb"><h3>{e(p["title"])}</h3><p>{e(p["desc"])}</p><div class="nv-meta"><span>{fmt_date(p["published"])}</span></div></div></a>')
-    body = f'''<section class="nv-hero fx wide"><div class="nv-wrap"><div class="nv-bc"><a href="/">Главная</a> / Журнал</div><h1>Nova Travel Journal</h1><p class="sub">Советы, маршруты и идеи для путешествий — без воды и выдуманных цен.</p></div></section>
+    body = f'''<section class="nv-hero fx wide"><div class="nv-wrap"><div class="nv-bc"><a href="/">Главная</a> / Журнал</div><h1>Novo Travel Journal</h1><p class="sub">Советы, маршруты и идеи для путешествий — без воды и выдуманных цен.</p></div></section>
 <section class="nv-sec"><div class="nv-wrap"><div class="nv-chips" id="blogCats"><button class="on" data-cat="">Все</button>{cats}</div>
 <div class="nv-grid" id="blogGrid">{cards}</div><div class="nv-empty" id="blogEmpty">В этой рубрике пока нет статей — скоро появятся.</div></div></section>
 {BLOGJS}'''
-    ld = [{"@context": "https://schema.org", "@type": "Blog", "name": "Nova Travel Journal", "url": BASE + "/blog/"}]
-    return page("Nova Travel Journal — журнал путешествий | Novo Tours", "Журнал Novo Tours: советы путешественникам, маршруты, бюджетные и самостоятельные поездки, путешествия с детьми.", "/blog/", body, countries, jsonld=ld, active="/blog/")
+    ld = [{"@context": "https://schema.org", "@type": "Blog", "name": "Novo Travel Journal", "url": BASE + "/blog/"}]
+    return page("Novo Travel Journal — журнал путешествий | Novo Tours", "Журнал Novo Tours: советы путешественникам, маршруты, бюджетные и самостоятельные поездки, путешествия с детьми.", "/blog/", body, countries, jsonld=ld, active="/blog/")
 
 
 def build_post(p, posts, countries):
@@ -358,9 +361,11 @@ def build_post(p, posts, countries):
     cta_name = cname.get(first, "Подбор тура")
     others = [x for x in posts if x["slug"] != p["slug"]][:3]
     more = "".join(f'<a class="nv-tile" href="/blog/{x["slug"]}/" style="text-decoration:none"><h3>{e(x["title"])}</h3><p>{e(x["desc"])}</p></a>' for x in others)
+    cover = p.get("cover")
+    cover_html = f'<figure class="nv-cover">{img_tag(cover, p["title"], lazy=False, w=1200, h=800)}</figure>' if cover else ""
     body = f'''<section class="nv-hero fx wide"><div class="nv-wrap"><div class="nv-bc"><a href="/">Главная</a> / <a href="/blog/">Журнал</a></div><div class="nv-eyebrow" style="color:#ffb454">{e(p["category"])}</div><h1 style="font-size:clamp(30px,5vw,52px)">{e(p["title"])}</h1>
 <p class="sub">{e(p["desc"])}</p><div class="facts"><span>Опубликовано: {fmt_date(p["published"])}</span><span>Обновлено: {fmt_date(p["updated"])}</span></div></div></section>
-<section class="nv-sec"><div class="nv-wrap"><article class="nv-post">{body_html}
+<section class="nv-sec"><div class="nv-wrap"><article class="nv-post">{cover_html}{body_html}
 {('<h2>Полезные ссылки</h2><ul class="nv-list">' + links + '</ul>') if links else ''}
 {('<h2>Связанные страны</h2><p>' + rc + '</p>') if rc else ''}
 <div class="nv-band" style="margin-top:32px"><h2>Хотите так же?</h2><p>Подберём тур под ваши даты и бюджет.</p><button class="nv-btn" data-nv-book="{e(cta_name)}">Подобрать тур</button></div>
@@ -368,8 +373,8 @@ def build_post(p, posts, countries):
 <section class="nv-sec alt"><div class="nv-wrap"><h2 class="nv-h2">Читайте также</h2><div class="nv-tiles">{more}</div></div></section>'''
     ld = [{"@context": "https://schema.org", "@type": "Article", "headline": p["title"], "description": p["desc"], "datePublished": p["published"], "dateModified": p["updated"],
            "author": {"@type": "Organization", "name": SITE}, "publisher": {"@type": "Organization", "name": SITE, "logo": {"@type": "ImageObject", "url": BASE + "/static/img/logo-icon.png"}},
-           "mainEntityOfPage": f"{BASE}/blog/{p['slug']}/", "image": BASE + "/static/img/og-banner.jpg"}]
-    return page(p["title"] + " | Novo Tours", p["desc"], f"/blog/{p['slug']}/", body, countries, jsonld=ld, active="/blog/", og_type="article", noindex=p.get("noindex", False),
+           "mainEntityOfPage": f"{BASE}/blog/{p['slug']}/", "image": BASE + (f"/static/img/{cover}" if cover else "/static/img/og-banner.jpg")}]
+    return page(p["title"] + " | Novo Tours", p["desc"], f"/blog/{p['slug']}/", body, countries, jsonld=ld, active="/blog/", og_type="article", noindex=p.get("noindex", False), og=(f"/static/img/{cover}" if cover else "/static/img/og-banner.jpg"),
                 head=f'<meta property="article:published_time" content="{e(p["published"])}"><meta property="article:modified_time" content="{e(p["updated"])}"><meta property="article:section" content="{e(p["category"])}">')
 
 
@@ -690,7 +695,7 @@ def build_home(countries, posts, reviews):
 
 <section class="nv-sec alt"><div class="nv-wrap"><div class="nv-eyebrow">Необычные места мира</div><h2 class="nv-h2">Там, где нет толп</h2><div class="nv-tiles">{unu}</div></div></section>
 
-<section class="nv-sec"><div class="nv-wrap"><div class="nv-eyebrow">Полезные советы</div><h2 class="nv-h2">Nova Travel Journal</h2><div class="nv-tiles">{tips}</div><p style="margin-top:20px"><a class="nv-btn line" href="/blog/">Все статьи</a></p></div></section>
+<section class="nv-sec"><div class="nv-wrap"><div class="nv-eyebrow">Полезные советы</div><h2 class="nv-h2">Novo Travel Journal</h2><div class="nv-tiles">{tips}</div><p style="margin-top:20px"><a class="nv-btn line" href="/blog/">Все статьи</a></p></div></section>
 
 <section class="nv-sec alt"><div class="nv-wrap"><div class="nv-eyebrow">Преимущества</div><h2 class="nv-h2">Почему Novo Tours</h2><div class="nv-tiles">{bt}</div></div></section>
 {reviews_html}
