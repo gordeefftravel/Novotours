@@ -1,5 +1,5 @@
 {
- "checked": "20 декабря 2026",
+ "checked": "21 декабря 2026",
  "source_label": "Sletat.ru",
  "source_url": "https://sletat.ru/hot-tour/saint_petersburg/",
  "pax_note": "за 2 взрослых",
@@ -34,149 +34,131 @@
    "page": "/excursions/"
   },
   {
-   "id": "tayhan-hotel-1222",
-   "n": "Tayhan Hotel",
+   "id": "cnr-inci-hotel-1226",
+   "n": "Cnr Inci Hotel",
    "t": "abroad",
    "c": "Турция",
-   "dt": "22–28 декабря 2026 · 6 ночей",
-   "k": "2026-12-22",
+   "dt": "26–29 декабря 2026 · 3 ночи",
+   "k": "2026-12-26",
    "m": [
     12
    ],
    "img": "istanbul.jpg",
-   "b": "3★ · только завтрак",
-   "p": 73751,
+   "b": "3★ · без питания",
+   "p": 68047,
    "u": "за 2 взрослых",
-   "d": "Турция · номер Standard.",
+   "d": "Турция · номер DELUXE DOUBLE OR TWIN ROOM WITH CITY VIEW.",
    "src": "https://sletat.ru/hot-tour/saint_petersburg/turkey/istanbul/",
    "auto": true
   },
   {
-   "id": "theodian-hotel-1222",
-   "n": "Theodian Hotel",
+   "id": "solin-airport-hotel-1226",
+   "n": "Solin Airport Hotel",
    "t": "abroad",
    "c": "Турция",
-   "dt": "22–28 декабря 2026 · 6 ночей",
-   "k": "2026-12-22",
+   "dt": "26–29 декабря 2026 · 3 ночи",
+   "k": "2026-12-26",
    "m": [
     12
    ],
    "img": "istanbul.jpg",
-   "b": "3★ · только завтрак",
-   "p": 77346,
+   "b": "4★ · без питания",
+   "p": 68525,
    "u": "за 2 взрослых",
-   "d": "Турция · номер ECONOMY ROOM WITHOUT WINDOW.",
+   "d": "Турция · номер STANDARD DOUBLE ROOM, CITY VIEW.",
    "src": "https://sletat.ru/hot-tour/saint_petersburg/turkey/istanbul/",
    "auto": true
   },
   {
-   "id": "business-life-hotel-gunesli-1225",
-   "n": "Business Life Hotel Gunesli",
+   "id": "express-inci-airport-hotel-1226",
+   "n": "Express Inci Airport Hotel",
    "t": "abroad",
    "c": "Турция",
-   "dt": "25–29 декабря 2026 · 4 ночи",
-   "k": "2026-12-25",
+   "dt": "26–29 декабря 2026 · 3 ночи",
+   "k": "2026-12-26",
    "m": [
     12
    ],
    "img": "istanbul.jpg",
+   "b": "3★ · без питания",
+   "p": 68717,
+   "u": "за 2 взрослых",
+   "d": "Турция · номер DOUBLE OR TWIN DELUXE.",
+   "src": "https://sletat.ru/hot-tour/saint_petersburg/turkey/istanbul/",
+   "auto": true
+  },
+  {
+   "id": "golden-sands-hotel-residences-1223",
+   "n": "Golden Sands Hotel & Residences",
+   "t": "abroad",
+   "c": "ОАЭ",
+   "dt": "23–28 декабря 2026 · 5 ночей",
+   "k": "2026-12-23",
+   "m": [
+    12
+   ],
+   "img": "dubai.jpg",
+   "imgMode": "country",
+   "b": "4★ · без питания",
+   "p": 80532,
+   "u": "за 2 взрослых",
+   "d": "ОАЭ · номер Deluxe.",
+   "src": "https://sletat.ru/hot-tour/saint_petersburg/uae/",
+   "auto": true
+  },
+  {
+   "id": "holiday-inn-express-dubai-safa-park-1223",
+   "n": "Holiday Inn Express Dubai Safa Park",
+   "t": "abroad",
+   "c": "ОАЭ",
+   "dt": "23–28 декабря 2026 · 5 ночей",
+   "k": "2026-12-23",
+   "m": [
+    12
+   ],
+   "img": "dubai.jpg",
+   "imgMode": "country",
+   "b": "3★ · только завтрак",
+   "p": 89644,
+   "u": "за 2 взрослых",
+   "d": "ОАЭ · номер Standard.",
+   "src": "https://sletat.ru/hot-tour/saint_petersburg/uae/",
+   "auto": true
+  },
+  {
+   "id": "oae-dubay-1223",
+   "n": "ОАЭ, Дубай",
+   "t": "abroad",
+   "c": "ОАЭ",
+   "dt": "23–28 декабря 2026 · 5 ночей",
+   "k": "2026-12-23",
+   "m": [
+    12
+   ],
+   "img": "dubai.jpg",
+   "imgMode": "country",
    "b": "только завтрак",
-   "p": 79498,
+   "p": 90251,
    "u": "за 2 взрослых",
-   "d": "Турция · номер Standard Double Or Twin Room.",
-   "src": "https://sletat.ru/hot-tour/saint_petersburg/turkey/istanbul/",
-   "auto": true
-  },
-  {
-   "id": "queen-elizabeth-2-1223",
-   "n": "Queen Elizabeth 2",
-   "t": "abroad",
-   "c": "ОАЭ",
-   "dt": "23–26 декабря 2026 · 3 ночи",
-   "k": "2026-12-23",
-   "m": [
-    12
-   ],
-   "img": "dubai.jpg",
-   "imgMode": "country",
-   "b": "4★ · только завтрак",
-   "p": 59720,
-   "u": "за 2 взрослых",
-   "d": "ОАЭ · номер CLASSIC ROOM.",
+   "d": "3Arabian Park Dubai · номер City View Room – King Bed.",
    "src": "https://sletat.ru/hot-tour/saint_petersburg/uae/",
    "auto": true
   },
   {
-   "id": "citymax-sharjah-1223",
-   "n": "Citymax Sharjah",
-   "t": "abroad",
-   "c": "ОАЭ",
-   "dt": "23–26 декабря 2026 · 3 ночи",
-   "k": "2026-12-23",
-   "m": [
-    12
-   ],
-   "img": "dubai.jpg",
-   "imgMode": "country",
-   "b": "3★ · только завтрак",
-   "p": 60268,
-   "u": "за 2 взрослых",
-   "d": "ОАЭ · номер Standard Room.",
-   "src": "https://sletat.ru/hot-tour/saint_petersburg/uae/",
-   "auto": true
-  },
-  {
-   "id": "holiday-inn-express-dubai-internet-city-1223",
-   "n": "Holiday Inn Express Dubai Internet City",
-   "t": "abroad",
-   "c": "ОАЭ",
-   "dt": "23–26 декабря 2026 · 3 ночи",
-   "k": "2026-12-23",
-   "m": [
-    12
-   ],
-   "img": "dubai.jpg",
-   "imgMode": "country",
-   "b": "3★ · только завтрак",
-   "p": 61320,
-   "u": "за 2 взрослых",
-   "d": "ОАЭ · номер STANDARD ROOM WITH SOFA BED.",
-   "src": "https://sletat.ru/hot-tour/saint_petersburg/uae/",
-   "auto": true
-  },
-  {
-   "id": "viking-club-1222",
+   "id": "viking-club-1226",
    "n": "Viking Club",
    "t": "abroad",
    "c": "Египет",
-   "dt": "22–30 декабря 2026 · 8 ночей",
-   "k": "2026-12-22",
+   "dt": "26–31 декабря 2026 · 5 ночей",
+   "k": "2026-12-26",
    "m": [
     12
    ],
    "img": "egypt.jpg",
-   "b": "4★ · только завтрак",
-   "p": 99276,
+   "b": "4★ · всё включено",
+   "p": 107868,
    "u": "за 2 взрослых",
-   "d": "Египет · номер STANDARD ROOM.",
-   "src": "https://sletat.ru/hot-tour/saint_petersburg/egypt/hotel_4/",
-   "auto": true
-  },
-  {
-   "id": "ecotel-dahab-bay-view-resort-1222",
-   "n": "Ecotel Dahab Bay View Resort",
-   "t": "abroad",
-   "c": "Египет",
-   "dt": "22–30 декабря 2026 · 8 ночей",
-   "k": "2026-12-22",
-   "m": [
-    12
-   ],
-   "img": "egypt.jpg",
-   "b": "4★ · только завтрак",
-   "p": 108996,
-   "u": "за 2 взрослых",
-   "d": "Египет · номер Standard Sea View Room.",
+   "d": "Египет · номер Standard.",
    "src": "https://sletat.ru/hot-tour/saint_petersburg/egypt/hotel_4/",
    "auto": true
   },
@@ -192,9 +174,27 @@
    ],
    "img": "egypt.jpg",
    "b": "4★ · всё включено",
-   "p": 110987,
+   "p": 111791,
    "u": "за 2 взрослых",
    "d": "Египет · номер STANDARD ROOM WITH GARDEN VIEW.",
+   "src": "https://sletat.ru/hot-tour/saint_petersburg/egypt/hotel_4/",
+   "auto": true
+  },
+  {
+   "id": "otium-senses-onatti-1224",
+   "n": "Otium Senses Onatti",
+   "t": "abroad",
+   "c": "Египет",
+   "dt": "24–30 декабря 2026 · 6 ночей",
+   "k": "2026-12-24",
+   "m": [
+    12
+   ],
+   "img": "egypt.jpg",
+   "b": "4★ · всё включено",
+   "p": 113756,
+   "u": "за 2 взрослых",
+   "d": "Египет · номер STANDARD ROOM Garden View.",
    "src": "https://sletat.ru/hot-tour/saint_petersburg/egypt/hotel_4/",
    "auto": true
   }
