@@ -1,5 +1,5 @@
 {
- "checked": "24 декабря 2026",
+ "checked": "25 декабря 2026",
  "source_label": "Sletat.ru",
  "source_url": "https://sletat.ru/hot-tour/saint_petersburg/",
  "pax_note": "за 2 взрослых",
@@ -34,38 +34,38 @@
    "page": "/excursions/"
   },
   {
+   "id": "yal-hotel-0108",
+   "n": "Yal? Hotel",
+   "t": "abroad",
+   "c": "Турция",
+   "dt": "8–15 января 2027 · 7 ночей",
+   "k": "2027-01-08",
+   "m": [
+    1
+   ],
+   "img": "istanbul.jpg",
+   "b": "без питания",
+   "p": 70781,
+   "u": "за 2 взрослых",
+   "d": "Турция · номер STANDARD DOUBLE ROOM (FULL DOUBLE BED).",
+   "src": "https://sletat.ru/hot-tour/saint_petersburg/turkey/istanbul/",
+   "auto": true
+  },
+  {
    "id": "cnr-inci-hotel-0107",
    "n": "Cnr Inci Hotel",
    "t": "abroad",
    "c": "Турция",
-   "dt": "7–15 января 2027 · 8 ночей",
+   "dt": "7–14 января 2027 · 7 ночей",
    "k": "2027-01-07",
    "m": [
     1
    ],
    "img": "istanbul.jpg",
    "b": "3★ · без питания",
-   "p": 68969,
+   "p": 71075,
    "u": "за 2 взрослых",
-   "d": "Турция · номер DOUBLE OR TWIN DELUXE.",
-   "src": "https://sletat.ru/hot-tour/saint_petersburg/turkey/istanbul/",
-   "auto": true
-  },
-  {
-   "id": "avist-hotel-avcilar-0107",
-   "n": "Avist Hotel Avcilar",
-   "t": "abroad",
-   "c": "Турция",
-   "dt": "7–15 января 2027 · 8 ночей",
-   "k": "2027-01-07",
-   "m": [
-    1
-   ],
-   "img": "istanbul.jpg",
-   "b": "без питания",
-   "p": 69915,
-   "u": "за 2 взрослых",
-   "d": "Турция · номер STANDARD DOUBLE ROOM.",
+   "d": "Турция · номер DELUXE DOUBLE OR TWIN ROOM WITH CITY VIEW.",
    "src": "https://sletat.ru/hot-tour/saint_petersburg/turkey/istanbul/",
    "auto": true
   },
@@ -74,60 +74,22 @@
    "n": "Heaven Inn Airport Hotel",
    "t": "abroad",
    "c": "Турция",
-   "dt": "7–15 января 2027 · 8 ночей",
+   "dt": "7–14 января 2027 · 7 ночей",
    "k": "2027-01-07",
    "m": [
     1
    ],
    "img": "istanbul.jpg",
    "b": "3★ · без питания",
-   "p": 70242,
+   "p": 72590,
    "u": "за 2 взрослых",
-   "d": "Турция · номер DELUXE DOUBLE ROOM,1 DOUBLE BED.",
+   "d": "Турция · номер DELUXE DOUBLE ROOM 1 DOUBLE BED.",
    "src": "https://sletat.ru/hot-tour/saint_petersburg/turkey/istanbul/",
    "auto": true
   },
   {
-   "id": "novotel-sharjah-expo-centre-1227",
-   "n": "Novotel Sharjah Expo Centre",
-   "t": "abroad",
-   "c": "ОАЭ",
-   "dt": "27–31 декабря 2026 · 4 ночи",
-   "k": "2026-12-27",
-   "m": [
-    12
-   ],
-   "img": "dubai.jpg",
-   "imgMode": "country",
-   "b": "4★ · только завтрак",
-   "p": 90243,
-   "u": "за 2 взрослых",
-   "d": "ОАЭ · номер Standard City View.",
-   "src": "https://sletat.ru/hot-tour/saint_petersburg/uae/",
-   "auto": true
-  },
-  {
-   "id": "doubletree-by-hilton-fujairah-city-1227",
-   "n": "Doubletree By Hilton Fujairah City",
-   "t": "abroad",
-   "c": "ОАЭ",
-   "dt": "27–31 декабря 2026 · 4 ночи",
-   "k": "2026-12-27",
-   "m": [
-    12
-   ],
-   "img": "dubai.jpg",
-   "imgMode": "country",
-   "b": "5★ · только завтрак",
-   "p": 95124,
-   "u": "за 2 взрослых",
-   "d": "ОАЭ · номер Guest Room.",
-   "src": "https://sletat.ru/hot-tour/saint_petersburg/uae/",
-   "auto": true
-  },
-  {
-   "id": "citymax-sharjah-0107",
-   "n": "Citymax Sharjah",
+   "id": "royal-hotel-0107",
+   "n": "Royal Hotel",
    "t": "abroad",
    "c": "ОАЭ",
    "dt": "7–14 января 2027 · 7 ночей",
@@ -137,10 +99,48 @@
    ],
    "img": "dubai.jpg",
    "imgMode": "country",
-   "b": "3★ · только завтрак",
-   "p": 106939,
+   "b": "3★ · без питания",
+   "p": 109398,
    "u": "за 2 взрослых",
    "d": "ОАЭ · номер Standard.",
+   "src": "https://sletat.ru/hot-tour/saint_petersburg/uae/",
+   "auto": true
+  },
+  {
+   "id": "al-seef-0107",
+   "n": "Al Seef",
+   "t": "abroad",
+   "c": "ОАЭ",
+   "dt": "7–14 января 2027 · 7 ночей",
+   "k": "2027-01-07",
+   "m": [
+    1
+   ],
+   "img": "dubai.jpg",
+   "imgMode": "country",
+   "b": "3★ · без питания",
+   "p": 110246,
+   "u": "за 2 взрослых",
+   "d": "ОАЭ · номер Standard.",
+   "src": "https://sletat.ru/hot-tour/saint_petersburg/uae/",
+   "auto": true
+  },
+  {
+   "id": "red-castle-hotel-0107",
+   "n": "Red Castle Hotel",
+   "t": "abroad",
+   "c": "ОАЭ",
+   "dt": "7–14 января 2027 · 7 ночей",
+   "k": "2027-01-07",
+   "m": [
+    1
+   ],
+   "img": "dubai.jpg",
+   "imgMode": "country",
+   "b": "4★ · без питания",
+   "p": 112306,
+   "u": "за 2 взрослых",
+   "d": "ОАЭ · номер Deluxe Suite.",
    "src": "https://sletat.ru/hot-tour/saint_petersburg/uae/",
    "auto": true
   },
@@ -156,46 +156,46 @@
    ],
    "img": "egypt.jpg",
    "b": "4★ · только завтрак",
-   "p": 104596,
+   "p": 105054,
    "u": "за 2 взрослых",
    "d": "Египет · номер COMFORT TRIPLE ROOM.",
    "src": "https://sletat.ru/hot-tour/saint_petersburg/egypt/hotel_4/",
    "auto": true
   },
   {
-   "id": "middle-east-pyramids-view-1228",
+   "id": "middle-east-pyramids-view-1227",
    "n": "Middle East pyramids view",
    "t": "abroad",
    "c": "Египет",
-   "dt": "28 декабря – 3 января 2027 · 6 ночей",
-   "k": "2026-12-28",
+   "dt": "27 декабря – 3 января 2027 · 7 ночей",
+   "k": "2026-12-27",
    "m": [
     1,
     12
    ],
    "img": "egypt.jpg",
    "b": "4★ · только завтрак",
-   "p": 106798,
+   "p": 112594,
    "u": "за 2 взрослых",
    "d": "Египет.",
    "src": "https://sletat.ru/hot-tour/saint_petersburg/egypt/hotel_4/",
    "auto": true
   },
   {
-   "id": "majestic-apartments-1226",
-   "n": "Majestic apartments",
+   "id": "regina-resort-el-sokhna-0106",
+   "n": "Regina Resort El Sokhna",
    "t": "abroad",
    "c": "Египет",
-   "dt": "26–31 декабря 2026 · 5 ночей",
-   "k": "2026-12-26",
+   "dt": "6–14 января 2027 · 8 ночей",
+   "k": "2027-01-06",
    "m": [
-    12
+    1
    ],
    "img": "egypt.jpg",
-   "b": "4★ · без питания",
-   "p": 116105,
+   "b": "4★ · только завтрак",
+   "p": 116695,
    "u": "за 2 взрослых",
-   "d": "Египет · номер STANDARD STUDIO, BALCONY, CITY VIEW , 2 TWIN BEDS.",
+   "d": "Египет · номер SUPERIOR DOUBLE OR TWIN ROOM, POOL VIEW.",
    "src": "https://sletat.ru/hot-tour/saint_petersburg/egypt/hotel_4/",
    "auto": true
   }
