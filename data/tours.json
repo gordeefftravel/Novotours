@@ -1,5 +1,5 @@
 {
- "checked": "26 декабря 2026",
+ "checked": "27 декабря 2026",
  "source_label": "Sletat.ru",
  "source_url": "https://sletat.ru/hot-tour/saint_petersburg/",
  "pax_note": "за 2 взрослых",
@@ -34,38 +34,20 @@
    "page": "/excursions/"
   },
   {
-   "id": "the-laila-hotel-0109",
+   "id": "the-laila-hotel-0110",
    "n": "The Laila Hotel",
    "t": "abroad",
    "c": "Турция",
-   "dt": "9–16 января 2027 · 7 ночей",
-   "k": "2027-01-09",
+   "dt": "10–17 января 2027 · 7 ночей",
+   "k": "2027-01-10",
    "m": [
     1
    ],
    "img": "istanbul.jpg",
-   "b": "3★ · только завтрак",
-   "p": 61645,
+   "b": "3★ · без питания",
+   "p": 57381,
    "u": "за 2 взрослых",
-   "d": "Турция · номер Economy Room.",
-   "src": "https://sletat.ru/hot-tour/saint_petersburg/turkey/istanbul/",
-   "auto": true
-  },
-  {
-   "id": "the-lola-hotel-0109",
-   "n": "The Lola Hotel",
-   "t": "abroad",
-   "c": "Турция",
-   "dt": "9–16 января 2027 · 7 ночей",
-   "k": "2027-01-09",
-   "m": [
-    1
-   ],
-   "img": "istanbul.jpg",
-   "b": "2★ · без питания",
-   "p": 62671,
-   "u": "за 2 взрослых",
-   "d": "Турция · номер Economy Double.",
+   "d": "Турция · номер ECONOMY ROOM (BASEMENT).",
    "src": "https://sletat.ru/hot-tour/saint_petersburg/turkey/istanbul/",
    "auto": true
   },
@@ -74,16 +56,34 @@
    "n": "The Zanadu",
    "t": "abroad",
    "c": "Турция",
-   "dt": "9–16 января 2027 · 7 ночей",
+   "dt": "9–14 января 2027 · 5 ночей",
    "k": "2027-01-09",
    "m": [
     1
    ],
    "img": "istanbul.jpg",
    "b": "3★ · только завтрак",
-   "p": 63122,
+   "p": 58004,
    "u": "за 2 взрослых",
-   "d": "Турция · номер Economy Room.",
+   "d": "Турция · номер ECONOMY ROOM.",
+   "src": "https://sletat.ru/hot-tour/saint_petersburg/turkey/istanbul/",
+   "auto": true
+  },
+  {
+   "id": "cnr-inci-hotel-0110",
+   "n": "Cnr Inci Hotel",
+   "t": "abroad",
+   "c": "Турция",
+   "dt": "10–17 января 2027 · 7 ночей",
+   "k": "2027-01-10",
+   "m": [
+    1
+   ],
+   "img": "istanbul.jpg",
+   "b": "3★ · без питания",
+   "p": 58509,
+   "u": "за 2 взрослых",
+   "d": "Турция · номер DOUBLE OR TWIN DELUXE.",
    "src": "https://sletat.ru/hot-tour/saint_petersburg/turkey/istanbul/",
    "auto": true
   },
@@ -100,7 +100,7 @@
    "img": "dubai.jpg",
    "imgMode": "country",
    "b": "3★ · без питания",
-   "p": 99490,
+   "p": 100001,
    "u": "за 2 взрослых",
    "d": "ОАЭ · номер Standard.",
    "src": "https://sletat.ru/hot-tour/saint_petersburg/uae/",
@@ -119,15 +119,15 @@
    "img": "dubai.jpg",
    "imgMode": "country",
    "b": "4★ · без питания",
-   "p": 100768,
+   "p": 101279,
    "u": "за 2 взрослых",
    "d": "ОАЭ · номер Deluxe Suite.",
    "src": "https://sletat.ru/hot-tour/saint_petersburg/uae/",
    "auto": true
   },
   {
-   "id": "concorde-deira-hotel-0108",
-   "n": "Concorde Deira Hotel",
+   "id": "al-seef-0108",
+   "n": "Al Seef",
    "t": "abroad",
    "c": "ОАЭ",
    "dt": "8–14 января 2027 · 6 ночей",
@@ -137,34 +137,16 @@
    ],
    "img": "dubai.jpg",
    "imgMode": "country",
-   "b": "4★ · без питания",
-   "p": 103579,
+   "b": "3★ · без питания",
+   "p": 102386,
    "u": "за 2 взрослых",
-   "d": "ОАЭ.",
+   "d": "ОАЭ · номер Standard.",
    "src": "https://sletat.ru/hot-tour/saint_petersburg/uae/",
    "auto": true
   },
   {
-   "id": "royal-beach-hurghada-0109",
-   "n": "Royal Beach Hurghada",
-   "t": "abroad",
-   "c": "Египет",
-   "dt": "9–19 января 2027 · 10 ночей",
-   "k": "2027-01-09",
-   "m": [
-    1
-   ],
-   "img": "egypt.jpg",
-   "b": "4★ · без питания",
-   "p": 103866,
-   "u": "за 2 взрослых",
-   "d": "Египет.",
-   "src": "https://sletat.ru/hot-tour/saint_petersburg/egypt/hotel_4/",
-   "auto": true
-  },
-  {
-   "id": "el-karma-aqua-beach-resort-0108",
-   "n": "El Karma Aqua Beach Resort",
+   "id": "majestic-apartments-0108",
+   "n": "Majestic apartments",
    "t": "abroad",
    "c": "Египет",
    "dt": "8–16 января 2027 · 8 ночей",
@@ -174,27 +156,45 @@
    ],
    "img": "egypt.jpg",
    "b": "4★ · без питания",
-   "p": 110477,
+   "p": 93856,
    "u": "за 2 взрослых",
-   "d": "Египет.",
+   "d": "Египет · номер STANDARD STUDIO, BALCONY, CITY VIEW , 2 TWIN BEDS.",
    "src": "https://sletat.ru/hot-tour/saint_petersburg/egypt/hotel_4/",
    "auto": true
   },
   {
-   "id": "majestic-apartments-0104",
-   "n": "Majestic apartments",
+   "id": "swiss-heaven-sharming-inn-hotel-0110",
+   "n": "Swiss Heaven Sharming Inn Hotel",
    "t": "abroad",
    "c": "Египет",
-   "dt": "4–18 января 2027 · 14 ночей",
-   "k": "2027-01-04",
+   "dt": "10–18 января 2027 · 8 ночей",
+   "k": "2027-01-10",
+   "m": [
+    1
+   ],
+   "img": "egypt.jpg",
+   "b": "4★ · всё включено",
+   "p": 95572,
+   "u": "за 2 взрослых",
+   "d": "Египет · номер Standard Room.",
+   "src": "https://sletat.ru/hot-tour/saint_petersburg/egypt/hotel_4/",
+   "auto": true
+  },
+  {
+   "id": "solymar-ivory-suites-0109",
+   "n": "Solymar Ivory Suites",
+   "t": "abroad",
+   "c": "Египет",
+   "dt": "9–16 января 2027 · 7 ночей",
+   "k": "2027-01-09",
    "m": [
     1
    ],
    "img": "egypt.jpg",
    "b": "4★ · без питания",
-   "p": 110744,
+   "p": 102074,
    "u": "за 2 взрослых",
-   "d": "Египет · номер STANDARD STUDIO, BALCONY, CITY VIEW.",
+   "d": "Египет.",
    "src": "https://sletat.ru/hot-tour/saint_petersburg/egypt/hotel_4/",
    "auto": true
   }
