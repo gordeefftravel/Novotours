@@ -1,5 +1,5 @@
 {
- "checked": "28 декабря 2026",
+ "checked": "29 декабря 2026",
  "source_label": "Sletat.ru",
  "source_url": "https://sletat.ru/hot-tour/saint_petersburg/",
  "pax_note": "за 2 взрослых",
@@ -34,167 +34,167 @@
    "page": "/excursions/"
   },
   {
-   "id": "the-laila-hotel-0109",
-   "n": "The Laila Hotel",
+   "id": "zeugma-suit-0112",
+   "n": "Zeugma Suit",
    "t": "abroad",
    "c": "Турция",
-   "dt": "9–14 января 2027 · 5 ночей",
-   "k": "2027-01-09",
-   "m": [
-    1
-   ],
-   "img": "istanbul.jpg",
-   "b": "3★ · без питания",
-   "p": 58285,
-   "u": "за 2 взрослых",
-   "d": "Турция · номер Economy Room.",
-   "src": "https://sletat.ru/hot-tour/saint_petersburg/turkey/istanbul/",
-   "auto": true
-  },
-  {
-   "id": "the-lola-hotel-0109",
-   "n": "The Lola Hotel",
-   "t": "abroad",
-   "c": "Турция",
-   "dt": "9–14 января 2027 · 5 ночей",
-   "k": "2027-01-09",
+   "dt": "12–19 января 2027 · 7 ночей",
+   "k": "2027-01-12",
    "m": [
     1
    ],
    "img": "istanbul.jpg",
    "b": "2★ · без питания",
-   "p": 58285,
+   "p": 77160,
    "u": "за 2 взрослых",
-   "d": "Турция · номер Economy Room.",
+   "d": "Турция · номер ECONOMY ROOM, 1 QUEEN BED.",
    "src": "https://sletat.ru/hot-tour/saint_petersburg/turkey/istanbul/",
    "auto": true
   },
   {
-   "id": "theodian-hotel-0109",
-   "n": "Theodian Hotel",
+   "id": "antis-hotel-0108",
+   "n": "Antis Hotel",
    "t": "abroad",
    "c": "Турция",
-   "dt": "9–14 января 2027 · 5 ночей",
-   "k": "2027-01-09",
+   "dt": "8–13 января 2027 · 5 ночей",
+   "k": "2027-01-08",
    "m": [
     1
    ],
    "img": "istanbul.jpg",
-   "b": "3★ · только завтрак",
-   "p": 61262,
+   "b": "4★ · только завтрак",
+   "p": 79460,
    "u": "за 2 взрослых",
-   "d": "Турция · номер Eco Room.",
+   "d": "Турция · номер STANDARD.",
    "src": "https://sletat.ru/hot-tour/saint_petersburg/turkey/istanbul/",
    "auto": true
   },
   {
-   "id": "citymax-sharjah-0108",
+   "id": "albatros-premier-hotel-0108",
+   "n": "Albatros Premier Hotel",
+   "t": "abroad",
+   "c": "Турция",
+   "dt": "8–13 января 2027 · 5 ночей",
+   "k": "2027-01-08",
+   "m": [
+    1
+   ],
+   "img": "istanbul.jpg",
+   "b": "4★ · только завтрак",
+   "p": 79485,
+   "u": "за 2 взрослых",
+   "d": "Турция · номер STANDARD.",
+   "src": "https://sletat.ru/hot-tour/saint_petersburg/turkey/istanbul/",
+   "auto": true
+  },
+  {
+   "id": "citymax-sharjah-0112",
    "n": "Citymax Sharjah",
    "t": "abroad",
    "c": "ОАЭ",
-   "dt": "8–14 января 2027 · 6 ночей",
-   "k": "2027-01-08",
+   "dt": "12–19 января 2027 · 7 ночей",
+   "k": "2027-01-12",
    "m": [
     1
    ],
    "img": "dubai.jpg",
    "imgMode": "country",
    "b": "3★ · только завтрак",
-   "p": 95742,
+   "p": 86699,
    "u": "за 2 взрослых",
    "d": "ОАЭ · номер Standard.",
    "src": "https://sletat.ru/hot-tour/saint_petersburg/uae/",
    "auto": true
   },
   {
-   "id": "royal-hotel-0108",
+   "id": "royal-hotel-0112",
    "n": "Royal Hotel",
    "t": "abroad",
    "c": "ОАЭ",
-   "dt": "8–14 января 2027 · 6 ночей",
-   "k": "2027-01-08",
+   "dt": "12–19 января 2027 · 7 ночей",
+   "k": "2027-01-12",
    "m": [
     1
    ],
    "img": "dubai.jpg",
    "imgMode": "country",
    "b": "3★ · без питания",
-   "p": 99490,
+   "p": 88660,
    "u": "за 2 взрослых",
    "d": "ОАЭ · номер Standard.",
    "src": "https://sletat.ru/hot-tour/saint_petersburg/uae/",
    "auto": true
   },
   {
-   "id": "red-castle-hotel-0108",
-   "n": "Red Castle Hotel",
+   "id": "crystal-plaza-hotel-0112",
+   "n": "Crystal Plaza Hotel",
    "t": "abroad",
    "c": "ОАЭ",
-   "dt": "8–14 января 2027 · 6 ночей",
-   "k": "2027-01-08",
+   "dt": "12–19 января 2027 · 7 ночей",
+   "k": "2027-01-12",
    "m": [
     1
    ],
    "img": "dubai.jpg",
    "imgMode": "country",
-   "b": "4★ · без питания",
-   "p": 100768,
+   "b": "2★ · только завтрак",
+   "p": 93946,
    "u": "за 2 взрослых",
-   "d": "ОАЭ · номер Deluxe Suite.",
+   "d": "ОАЭ · номер Standard.",
    "src": "https://sletat.ru/hot-tour/saint_petersburg/uae/",
    "auto": true
   },
   {
-   "id": "royal-beach-hurghada-0111",
-   "n": "Royal Beach Hurghada",
+   "id": "majestic-apartments-0111",
+   "n": "Majestic apartments",
    "t": "abroad",
    "c": "Египет",
-   "dt": "11–19 января 2027 · 8 ночей",
+   "dt": "11–18 января 2027 · 7 ночей",
    "k": "2027-01-11",
    "m": [
     1
    ],
    "img": "egypt.jpg",
    "b": "4★ · без питания",
-   "p": 91195,
-   "u": "за 2 взрослых",
-   "d": "Египет.",
-   "src": "https://sletat.ru/hot-tour/saint_petersburg/egypt/hotel_4/",
-   "auto": true
-  },
-  {
-   "id": "majestic-apartments-0109",
-   "n": "Majestic apartments",
-   "t": "abroad",
-   "c": "Египет",
-   "dt": "9–16 января 2027 · 7 ночей",
-   "k": "2027-01-09",
-   "m": [
-    1
-   ],
-   "img": "egypt.jpg",
-   "b": "4★ · без питания",
-   "p": 92221,
+   "p": 66290,
    "u": "за 2 взрослых",
    "d": "Египет · номер STANDARD STUDIO, BALCONY, CITY VIEW , 2 TWIN BEDS.",
    "src": "https://sletat.ru/hot-tour/saint_petersburg/egypt/hotel_4/",
    "auto": true
   },
   {
-   "id": "bliss-nada-beach-resort-0111",
-   "n": "Bliss Nada Beach Resort",
+   "id": "oyster-bay-beach-suites-0111",
+   "n": "Oyster Bay Beach Suites",
    "t": "abroad",
    "c": "Египет",
-   "dt": "11–19 января 2027 · 8 ночей",
+   "dt": "11–18 января 2027 · 7 ночей",
    "k": "2027-01-11",
    "m": [
     1
    ],
    "img": "egypt.jpg",
-   "b": "4★ · только завтрак",
-   "p": 94805,
+   "b": "4★ · без питания",
+   "p": 77113,
    "u": "за 2 взрослых",
-   "d": "Египет · номер STANDARD ROOM.",
+   "d": "Египет.",
+   "src": "https://sletat.ru/hot-tour/saint_petersburg/egypt/hotel_4/",
+   "auto": true
+  },
+  {
+   "id": "solymar-ivory-suites-0108",
+   "n": "Solymar Ivory Suites",
+   "t": "abroad",
+   "c": "Египет",
+   "dt": "8–14 января 2027 · 6 ночей",
+   "k": "2027-01-08",
+   "m": [
+    1
+   ],
+   "img": "egypt.jpg",
+   "b": "4★ · без питания",
+   "p": 82747,
+   "u": "за 2 взрослых",
+   "d": "Египет.",
    "src": "https://sletat.ru/hot-tour/saint_petersburg/egypt/hotel_4/",
    "auto": true
   }
